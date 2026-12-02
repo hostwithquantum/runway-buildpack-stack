@@ -6,16 +6,16 @@
   uri = "docker://docker.io/paketobuildpacks/dotnet-execute:1.2.52"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/dotnet-core-aspnet-runtime:2.0.0"
+  uri = "docker://docker.io/paketobuildpacks/dotnet-core-aspnet-runtime:2.0.1"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/dotnet-core-sdk:2.0.1"
+  uri = "docker://docker.io/paketobuildpacks/dotnet-core-sdk:2.0.2"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/icu:0.11.4"
+  uri = "docker://docker.io/paketobuildpacks/icu:0.11.5"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/node-engine:8.12.4"
+  uri = "docker://docker.io/paketobuildpacks/node-engine:8.13.0"
 
 [[dependencies]]
   uri = "docker://docker.io/paketobuildpacks/dotnet-publish:1.3.21"

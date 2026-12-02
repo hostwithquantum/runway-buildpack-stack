@@ -6,7 +6,7 @@ api = "0.8"
   id = "runway-buildpacks/dotnet-core"
   keywords = ["dotnet"]
   name = "Buildpack for .NET Core"
-  version = "3.1.93"
+  version = "3.1.94"
 
   [[buildpack.licenses]]
     type = "Apache-2.0"
@@ -20,17 +20,17 @@ api = "0.8"
   [[order.group]]
     id = "paketo-buildpacks/dotnet-core-sdk"
     optional = true
-    version = "2.0.1"
+    version = "2.0.2"
 
   [[order.group]]
     id = "paketo-buildpacks/icu"
     optional = true
-    version = "0.11.4"
+    version = "0.11.5"
 
   [[order.group]]
     id = "paketo-buildpacks/node-engine"
     optional = true
-    version = "8.12.4"
+    version = "8.13.0"
 
   [[order.group]]
     id = "paketo-buildpacks/dotnet-publish"
@@ -40,7 +40,7 @@ api = "0.8"
   [[order.group]]
     id = "paketo-buildpacks/dotnet-core-aspnet-runtime"
     optional = true
-    version = "2.0.0"
+    version = "2.0.1"
 
   [[order.group]]
     id = "paketo-buildpacks/dotnet-execute"
