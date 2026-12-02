@@ -3,25 +3,25 @@
   uri = "./"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/node-engine:8.12.4"
+  uri = "docker://docker.io/paketobuildpacks/node-engine:8.13.0"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/node-start:2.7.16"
+  uri = "docker://docker.io/paketobuildpacks/node-start:2.7.17"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/npm-install:2.3.39"
+  uri = "docker://docker.io/paketobuildpacks/npm-install:2.3.40"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/npm-start:2.5.16"
+  uri = "docker://docker.io/paketobuildpacks/npm-start:2.5.17"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/yarn-install:2.7.32"
+  uri = "docker://docker.io/paketobuildpacks/yarn-install:2.7.33"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/yarn:2.6.0"
+  uri = "docker://docker.io/paketobuildpacks/yarn:2.6.1"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/yarn-start:2.5.46"
+  uri = "docker://docker.io/paketobuildpacks/yarn-start:2.5.47"
 
 [[dependencies]]
   uri = "docker://docker.io/paketobuildpacks/procfile:5.15.10"
@@ -33,4 +33,4 @@
   uri = "docker://docker.io/paketobuildpacks/image-labels:4.14.9"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/node-run-script:2.3.63"
+  uri = "docker://docker.io/paketobuildpacks/node-run-script:2.3.64"
