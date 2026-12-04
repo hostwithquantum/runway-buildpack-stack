@@ -37,8 +37,8 @@ uri = 'docker://r.planetary-quantum.com/buildpacks/ruby:0.47.95'
 version = '0.47.95'
 
 [[buildpacks]]
-uri = 'docker://docker.io/paketobuildpacks/web-servers:4.17.0'
-version = '4.17.0'
+uri = 'docker://docker.io/paketobuildpacks/web-servers:4.18.0'
+version = '4.18.0'
 
 [[buildpacks]]
 uri = 'docker://r.planetary-quantum.com/buildpacks/deno:0.6.0'
@@ -84,7 +84,7 @@ version = '0.1.86'
 [[order]]
 [[order.group]]
 id = 'paketo-buildpacks/web-servers'
-version = '4.17.0'
+version = '4.18.0'
 
 [[order]]
 [[order.group]]
