@@ -146,6 +146,7 @@ var buildpackDocURLs = map[string]string{
 	"python":            "/docs/recipes/deploy-python/",
 	"ruby":              "/docs/recipes/deploy-ruby/",
 	"runway":            "/docs/recipes/static/",
+	"web-servers":       "/docs/recipes/static/",
 }
 
 func generateIndexPage(docsDir string, buildpacks []buildpackInfo) error {

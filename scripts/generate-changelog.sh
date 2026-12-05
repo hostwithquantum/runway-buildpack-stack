@@ -39,7 +39,7 @@ echo ""
 total_updated=0
 major_count=0
 
-for buildpack in dotnet-core go java java-native-image nodejs php python ruby runway; do
+for buildpack in dotnet-core go java java-native-image nodejs php python ruby runway web-servers; do
   if git diff --quiet "$FROM_TAG..$TO_REF" -- "meta/$buildpack/buildpack.toml" 2>/dev/null; then
     continue
   fi

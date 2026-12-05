@@ -14,7 +14,7 @@ jobs:
     name: Update ${{ matrix.buildpack }}/buildpack.toml
     strategy:
       matrix:
-        buildpack: [dotnet-core, go, java, java-native-image, nodejs, php, python, ruby, runway]
+        buildpack: [dotnet-core, go, java, java-native-image, nodejs, php, python, ruby, runway, web-servers]
     runs-on: ubuntu-latest
     steps:
     - id: token
