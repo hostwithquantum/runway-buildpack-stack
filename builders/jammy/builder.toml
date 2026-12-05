@@ -9,20 +9,20 @@ uri = 'docker://r.planetary-quantum.com/buildpacks/go:4.13.102'
 version = '4.13.102'
 
 [[buildpacks]]
-uri = 'docker://r.planetary-quantum.com/buildpacks/java-native-image:11.15.105'
-version = '11.15.105'
+uri = 'docker://r.planetary-quantum.com/buildpacks/java-native-image:11.15.106'
+version = '11.15.106'
 
 [[buildpacks]]
-uri = 'docker://r.planetary-quantum.com/buildpacks/java:18.12.156'
-version = '18.12.156'
+uri = 'docker://r.planetary-quantum.com/buildpacks/java:18.12.157'
+version = '18.12.157'
 
 [[buildpacks]]
 uri = 'docker://r.planetary-quantum.com/buildpacks/nodejs:9.3.85'
 version = '9.3.85'
 
 [[buildpacks]]
-uri = 'docker://r.planetary-quantum.com/buildpacks/php:2.19.92'
-version = '2.19.92'
+uri = 'docker://r.planetary-quantum.com/buildpacks/php:2.19.93'
+version = '2.19.93'
 
 [[buildpacks]]
 uri = 'docker://docker.io/paketobuildpacks/procfile:5.15.10'
@@ -45,8 +45,8 @@ uri = 'docker://r.planetary-quantum.com/buildpacks/deno:0.6.0'
 version = '0.6.0'
 
 [[buildpacks]]
-uri = 'docker://r.planetary-quantum.com/buildpacks/runway:0.1.86'
-version = '0.1.86'
+uri = 'docker://r.planetary-quantum.com/buildpacks/runway:0.1.87'
+version = '0.1.87'
 
 [lifecycle]
 version = '0.21.30'
@@ -74,12 +74,12 @@ version = '2.30.78'
 [[order]]
 [[order.group]]
 id = 'runway-buildpacks/php'
-version = '2.19.92'
+version = '2.19.93'
 
 [[order]]
 [[order.group]]
 id = 'runway-buildpacks/runway'
-version = '0.1.86'
+version = '0.1.87'
 
 [[order]]
 [[order.group]]
@@ -89,12 +89,12 @@ version = '4.19.0'
 [[order]]
 [[order.group]]
 id = 'runway-buildpacks/java-native-image'
-version = '11.15.105'
+version = '11.15.106'
 
 [[order]]
 [[order.group]]
 id = 'runway-buildpacks/java'
-version = '18.12.156'
+version = '18.12.157'
 
 [[order]]
 [[order.group]]
