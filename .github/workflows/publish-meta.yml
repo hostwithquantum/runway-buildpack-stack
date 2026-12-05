@@ -27,6 +27,7 @@ jobs:
           - python
           - ruby
           - runway
+          - web-servers
     runs-on: ubuntu-latest
     env:
       IMAGE: r.planetary-quantum.com/buildpacks/${{ matrix.buildpack }}
