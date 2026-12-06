@@ -9,8 +9,8 @@ uri = 'docker://r.planetary-quantum.com/buildpacks/go:4.13.102'
 version = '4.13.102'
 
 [[buildpacks]]
-uri = 'docker://r.planetary-quantum.com/buildpacks/java-native-image:11.15.106'
-version = '11.15.106'
+uri = 'docker://r.planetary-quantum.com/buildpacks/java-native-image:11.15.107'
+version = '11.15.107'
 
 [[buildpacks]]
 uri = 'docker://r.planetary-quantum.com/buildpacks/java:18.12.157'
@@ -89,7 +89,7 @@ version = '4.19.0'
 [[order]]
 [[order.group]]
 id = 'runway-buildpacks/java-native-image'
-version = '11.15.106'
+version = '11.15.107'
 
 [[order]]
 [[order.group]]
