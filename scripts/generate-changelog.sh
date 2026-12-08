@@ -48,10 +48,10 @@ for buildpack in dotnet-core go java java-native-image nodejs php python ruby ru
   new_version=$(extract_buildpack_version "$TO_REF" "$buildpack")
   total_updated=$((total_updated + 1))
 
-  echo "## $buildpack"
-  echo "**Buildpack:** ${old_version:-unknown} → **${new_version:-unknown}**"
+  echo "**${buildpack}**"
+  echo "${old_version:-unknown} → **${new_version:-unknown}**"
   echo ""
-  echo "### Dependency Updates"
+  echo "Dependency Updates"
 
   old_deps=$(extract_deps "$FROM_TAG" "$buildpack")
   new_deps=$(extract_deps "$TO_REF" "$buildpack")
@@ -77,7 +77,7 @@ for buildpack in dotnet-core go java java-native-image nodejs php python ruby ru
   echo ""
 done
 
-echo "## Summary"
+echo "**Summary**"
 echo ""
 echo "**Total Buildpack Updates:** $total_updated"
 echo ""
