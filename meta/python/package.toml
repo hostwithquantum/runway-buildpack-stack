@@ -3,37 +3,37 @@
   uri = "./"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/cpython:1.19.2"
+  uri = "docker://docker.io/paketobuildpacks/cpython:1.20.0"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/pip:0.30.4"
+  uri = "docker://docker.io/paketobuildpacks/pip:0.30.5"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/pipenv:1.34.0"
+  uri = "docker://docker.io/paketobuildpacks/pipenv:1.34.1"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/pipenv-install:0.7.54"
+  uri = "docker://docker.io/paketobuildpacks/pipenv-install:0.7.55"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/pip-install:0.7.55"
+  uri = "docker://docker.io/paketobuildpacks/pip-install:0.7.56"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/python-start:0.18.10"
+  uri = "docker://docker.io/paketobuildpacks/python-start:0.18.11"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/miniconda:0.11.52"
+  uri = "docker://docker.io/paketobuildpacks/miniconda:0.11.53"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/conda-env-update:0.8.52"
+  uri = "docker://docker.io/paketobuildpacks/conda-env-update:0.8.53"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/poetry:0.17.32"
+  uri = "docker://docker.io/paketobuildpacks/poetry:0.17.33"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/poetry-install:0.6.60"
+  uri = "docker://docker.io/paketobuildpacks/poetry-install:0.6.61"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/poetry-run:0.5.54"
+  uri = "docker://docker.io/paketobuildpacks/poetry-run:0.5.55"
 
 [[dependencies]]
   uri = "docker://docker.io/paketobuildpacks/procfile:5.15.10"
