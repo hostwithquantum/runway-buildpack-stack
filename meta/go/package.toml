@@ -9,25 +9,25 @@
   uri = "docker://docker.io/paketobuildpacks/git:1.1.25"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/go-build:2.4.52"
+  uri = "docker://docker.io/paketobuildpacks/go-build:2.4.53"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/go-dist:2.11.6"
+  uri = "docker://docker.io/paketobuildpacks/go-dist:2.12.1"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/go-mod-vendor:1.1.52"
+  uri = "docker://docker.io/paketobuildpacks/go-mod-vendor:1.1.53"
 
 [[dependencies]]
   uri = "docker://docker.io/paketobuildpacks/image-labels:4.14.9"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/node-engine:8.13.0"
+  uri = "docker://docker.io/paketobuildpacks/node-engine:8.14.1"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/node-run-script:2.3.64"
+  uri = "docker://docker.io/paketobuildpacks/node-run-script:2.3.65"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/npm-install:2.3.40"
+  uri = "docker://docker.io/paketobuildpacks/npm-install:2.3.41"
 
 [[dependencies]]
   uri = "docker://docker.io/paketobuildpacks/procfile:5.15.10"
