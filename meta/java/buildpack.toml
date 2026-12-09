@@ -6,7 +6,7 @@ api = "0.7"
   id = "runway-buildpacks/java"
   keywords = ["java", "composite"]
   name = "Buildpack for Java"
-  version = "18.12.157"
+  version = "18.12.158"
 
   [[buildpack.licenses]]
     type = "Apache-2.0"
@@ -24,17 +24,17 @@ api = "0.7"
   [[order.group]]
     id = "paketo-buildpacks/yarn"
     optional = true
-    version = "2.6.1"
+    version = "2.6.2"
 
   [[order.group]]
     id = "paketo-buildpacks/node-engine"
     optional = true
-    version = "8.13.0"
+    version = "8.14.1"
 
   [[order.group]]
     id = "paketo-buildpacks/syft"
     optional = true
-    version = "2.44.3"
+    version = "2.44.4"
 
   [[order.group]]
     id = "paketo-buildpacks/leiningen"
@@ -89,7 +89,7 @@ api = "0.7"
   [[order.group]]
     id = "paketo-buildpacks/spring-boot"
     optional = true
-    version = "5.42.0"
+    version = "5.42.1"
 
   [[order.group]]
     id = "paketo-buildpacks/procfile"
@@ -104,7 +104,7 @@ api = "0.7"
   [[order.group]]
     id = "paketo-buildpacks/datadog"
     optional = true
-    version = "6.15.6"
+    version = "6.15.7"
 
   [[order.group]]
     id = "paketo-buildpacks/java-memory-assistant"
