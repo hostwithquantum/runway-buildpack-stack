@@ -1,52 +1,52 @@
 description = 'Ubuntu 22.04 Jammy Jellyfish full image with buildpacks for Apache HTTPD, Go, Java, Java Native Image, .NET, NGINX, Node.js, PHP, Procfile, Python, and Ruby'
 
 [[buildpacks]]
-uri = 'docker://r.planetary-quantum.com/buildpacks/dotnet-core:3.1.94'
-version = '3.1.94'
+uri = 'docker://r.planetary-quantum.com/buildpacks/dotnet-core:3.1.95'
+version = '3.1.95'
 
 [[buildpacks]]
-uri = 'docker://r.planetary-quantum.com/buildpacks/go:4.13.102'
-version = '4.13.102'
+uri = 'docker://r.planetary-quantum.com/buildpacks/go:4.13.103'
+version = '4.13.103'
 
 [[buildpacks]]
-uri = 'docker://r.planetary-quantum.com/buildpacks/java-native-image:11.15.107'
-version = '11.15.107'
+uri = 'docker://r.planetary-quantum.com/buildpacks/java-native-image:11.15.108'
+version = '11.15.108'
 
 [[buildpacks]]
-uri = 'docker://r.planetary-quantum.com/buildpacks/java:18.12.157'
-version = '18.12.157'
+uri = 'docker://r.planetary-quantum.com/buildpacks/java:18.12.158'
+version = '18.12.158'
 
 [[buildpacks]]
-uri = 'docker://r.planetary-quantum.com/buildpacks/nodejs:9.3.85'
-version = '9.3.85'
+uri = 'docker://r.planetary-quantum.com/buildpacks/nodejs:9.3.86'
+version = '9.3.86'
 
 [[buildpacks]]
-uri = 'docker://r.planetary-quantum.com/buildpacks/php:2.19.93'
-version = '2.19.93'
+uri = 'docker://r.planetary-quantum.com/buildpacks/php:2.19.94'
+version = '2.19.94'
 
 [[buildpacks]]
 uri = 'docker://docker.io/paketobuildpacks/procfile:5.15.10'
 version = '5.15.10'
 
 [[buildpacks]]
-uri = 'docker://r.planetary-quantum.com/buildpacks/python:2.30.78'
-version = '2.30.78'
+uri = 'docker://r.planetary-quantum.com/buildpacks/python:2.30.79'
+version = '2.30.79'
 
 [[buildpacks]]
-uri = 'docker://r.planetary-quantum.com/buildpacks/ruby:0.47.95'
-version = '0.47.95'
+uri = 'docker://r.planetary-quantum.com/buildpacks/ruby:0.47.96'
+version = '0.47.96'
 
 [[buildpacks]]
-uri = 'docker://r.planetary-quantum.com/buildpacks/web-servers:4.19.0'
-version = '4.19.0'
+uri = 'docker://r.planetary-quantum.com/buildpacks/web-servers:4.19.1'
+version = '4.19.1'
 
 [[buildpacks]]
 uri = 'docker://r.planetary-quantum.com/buildpacks/deno:0.6.0'
 version = '0.6.0'
 
 [[buildpacks]]
-uri = 'docker://r.planetary-quantum.com/buildpacks/runway:0.1.87'
-version = '0.1.87'
+uri = 'docker://r.planetary-quantum.com/buildpacks/runway:0.1.88'
+version = '0.1.88'
 
 [lifecycle]
 version = '0.21.31'
@@ -54,52 +54,52 @@ version = '0.21.31'
 [[order]]
 [[order.group]]
 id = 'runway-buildpacks/ruby'
-version = '0.47.95'
+version = '0.47.96'
 
 [[order]]
 [[order.group]]
 id = 'runway-buildpacks/dotnet-core'
-version = '3.1.94'
+version = '3.1.95'
 
 [[order]]
 [[order.group]]
 id = 'runway-buildpacks/go'
-version = '4.13.102'
+version = '4.13.103'
 
 [[order]]
 [[order.group]]
 id = 'runway-buildpacks/python'
-version = '2.30.78'
+version = '2.30.79'
 
 [[order]]
 [[order.group]]
 id = 'runway-buildpacks/php'
-version = '2.19.93'
+version = '2.19.94'
 
 [[order]]
 [[order.group]]
 id = 'runway-buildpacks/runway'
-version = '0.1.87'
+version = '0.1.88'
 
 [[order]]
 [[order.group]]
 id = 'runway-buildpacks/web-servers'
-version = '4.19.0'
+version = '4.19.1'
 
 [[order]]
 [[order.group]]
 id = 'runway-buildpacks/java-native-image'
-version = '11.15.107'
+version = '11.15.108'
 
 [[order]]
 [[order.group]]
 id = 'runway-buildpacks/java'
-version = '18.12.157'
+version = '18.12.158'
 
 [[order]]
 [[order.group]]
 id = 'runway-buildpacks/nodejs'
-version = '9.3.85'
+version = '9.3.86'
 
 [[order]]
 [[order.group]]
@@ -112,7 +112,7 @@ id = 'runway-buildpacks/deno'
 version = '0.6.0'
 
 [build]
-image = 'docker.io/paketobuildpacks/build-jammy-full:0.1.260'
+image = 'docker.io/paketobuildpacks/build-jammy-full:0.1.261'
 
 [run]
 [[run.images]]
