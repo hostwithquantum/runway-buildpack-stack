@@ -4,7 +4,7 @@ api = "0.7"
   homepage = "https://github.com/paketo-buildpacks/php"
   id = "runway-buildpacks/php"
   name = "Buildpack for PHP"
-  version = "2.19.93"
+  version = "2.19.94"
 
   [[buildpack.licenses]]
     type = "Apache-2.0"
@@ -17,43 +17,43 @@ api = "0.7"
 
   [[order.group]]
     id = "paketo-buildpacks/php-dist"
-    version = "2.10.40"
+    version = "2.10.41"
 
   [[order.group]]
     id = "paketo-buildpacks/composer"
     optional = true
-    version = "0.9.3"
+    version = "0.9.4"
 
   [[order.group]]
     id = "paketo-buildpacks/composer-install"
     optional = true
-    version = "0.3.45"
+    version = "0.3.46"
 
   [[order.group]]
     id = "paketo-buildpacks/httpd"
-    version = "1.2.0"
+    version = "1.2.1"
 
   [[order.group]]
     id = "paketo-buildpacks/php-fpm"
-    version = "0.2.80"
+    version = "0.2.81"
 
   [[order.group]]
     id = "paketo-buildpacks/php-httpd"
-    version = "0.3.76"
+    version = "0.3.77"
 
   [[order.group]]
     id = "paketo-buildpacks/php-memcached-session-handler"
     optional = true
-    version = "0.2.53"
+    version = "0.2.54"
 
   [[order.group]]
     id = "paketo-buildpacks/php-redis-session-handler"
     optional = true
-    version = "0.2.66"
+    version = "0.2.67"
 
   [[order.group]]
     id = "paketo-buildpacks/php-start"
-    version = "0.5.24"
+    version = "0.5.25"
 
   [[order.group]]
     id = "paketo-buildpacks/procfile"
@@ -74,43 +74,43 @@ api = "0.7"
 
   [[order.group]]
     id = "paketo-buildpacks/php-dist"
-    version = "2.10.40"
+    version = "2.10.41"
 
   [[order.group]]
     id = "paketo-buildpacks/composer"
     optional = true
-    version = "0.9.3"
+    version = "0.9.4"
 
   [[order.group]]
     id = "paketo-buildpacks/composer-install"
     optional = true
-    version = "0.3.45"
+    version = "0.3.46"
 
   [[order.group]]
     id = "paketo-buildpacks/nginx"
-    version = "1.4.0"
+    version = "1.4.1"
 
   [[order.group]]
     id = "paketo-buildpacks/php-fpm"
-    version = "0.2.80"
+    version = "0.2.81"
 
   [[order.group]]
     id = "paketo-buildpacks/php-nginx"
-    version = "0.3.55"
+    version = "0.3.56"
 
   [[order.group]]
     id = "paketo-buildpacks/php-memcached-session-handler"
     optional = true
-    version = "0.2.53"
+    version = "0.2.54"
 
   [[order.group]]
     id = "paketo-buildpacks/php-redis-session-handler"
     optional = true
-    version = "0.2.66"
+    version = "0.2.67"
 
   [[order.group]]
     id = "paketo-buildpacks/php-start"
-    version = "0.5.24"
+    version = "0.5.25"
 
   [[order.group]]
     id = "paketo-buildpacks/procfile"
