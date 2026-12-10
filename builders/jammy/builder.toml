@@ -49,7 +49,7 @@ uri = 'docker://r.planetary-quantum.com/buildpacks/runway:0.1.88'
 version = '0.1.88'
 
 [lifecycle]
-version = '0.21.31'
+version = '0.21.32'
 
 [[order]]
 [[order.group]]
@@ -112,7 +112,7 @@ id = 'runway-buildpacks/deno'
 version = '0.6.0'
 
 [build]
-image = 'docker.io/paketobuildpacks/build-jammy-full:0.1.261'
+image = 'docker.io/paketobuildpacks/build-jammy-full:0.1.262'
 
 [run]
 [[run.images]]
