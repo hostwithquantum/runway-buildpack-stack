@@ -1,4 +1,4 @@
-FROM paketobuildpacks/ubuntu-noble-run:0.0.168
+FROM paketobuildpacks/ubuntu-noble-run:0.0.169
 
 # adding a default port because that makes everything work better with runway
 # see https://github.com/pngmbh/issues/issues/1201#issuecomment-1191657548
