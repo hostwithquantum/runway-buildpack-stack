@@ -11,6 +11,10 @@ on:
 
 permissions: {}
 
+concurrency:
+  group: publish-meta
+  cancel-in-progress: false
+
 jobs:
   meta:
     permissions:
@@ -36,17 +40,18 @@ jobs:
         uses: 1password/load-secrets-action@70062d7a876d3eb6334754fa26efd2fbd90c32f2 # v5.0.1
         with:
           export-env: false
+          version: ${{ vars.OP_VERSION }}
         env:
           OP_SERVICE_ACCOUNT_TOKEN: ${{ secrets.OP_RUNWAYOSS_SERVICE_ACCOUNT }}
           REGISTRY_USERNAME: op://RunwayOSS/robot-harbor-buildpacks/username
           REGISTRY_PASSWORD: op://RunwayOSS/robot-harbor-buildpacks/password
-      - uses: actions/checkout@v7.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: buildpacks/github-actions/setup-pack@v6.2.5
+      - uses: buildpacks/github-actions/setup-pack@7078125d8e32d4e192e8d06eefc2fc3a76eb16ad # v6.2.5
       - run: pack config experimental true
-      - uses: warjiang/setup-skopeo@v0.1.3
-      - uses: SebRollen/toml-action@v1.2.0
+      - uses: warjiang/setup-skopeo@71776e03c10d767c04af8924fe5a67763f9b3d34 # v0.1.3
+      - uses: SebRollen/toml-action@b1b3628f55fc3a28208d4203ada8b737e9687876 # v1.2.0
         id: version
         with:
           file: 'meta/${{ matrix.buildpack }}/buildpack.toml'
@@ -87,9 +92,10 @@ jobs:
           --pull-policy if-not-present
       - if: ${{ steps.exists.outputs.status == 'publish' }}
         run: |
-          skopeo login \
-            --username ${REGISTRY_USERNAME} \
-            --password ${REGISTRY_PASSWORD} \
+          printf '%s' "${REGISTRY_PASSWORD}" | skopeo login \
+            --username "${REGISTRY_USERNAME}" \
+            --password-stdin \
+            --tls-verify \
             r.planetary-quantum.com
         env:
           REGISTRY_USERNAME: ${{ steps.load-registry-credentials.outputs.REGISTRY_USERNAME }}
