@@ -1,8 +1,16 @@
 rules:
   secrets-outside-env:
     disable: true
-  unpinned-uses:
+  # 1password: op version from org variables
+  unpinned-tools:
     disable: true
+  # our own and paketo's actions
+  unpinned-uses:
+    config:
+      policies:
+        "hostwithquantum/*": any
+        "paketo-buildpacks/*": any
+        "*": hash-pin
   dependabot-cooldown:
     ignore:
       - dependabot.yml:20

@@ -27,16 +27,16 @@ jobs:
         private-key: ${{ secrets.RUNWAY_CI_BOT_PRIVATE_KEY }}
         owner: ${{ github.repository_owner }}
         repositories: |
-          runway-buildpack-stack
+          ${{ github.repository }}
           ${{ secrets.WWW_REPO }}
 
-    - uses: actions/checkout@v7.0.1
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       with:
         persist-credentials: false
         token: ${{ steps.token.outputs.token }}
         path: runway-buildpack-stack
 
-    - uses: actions/setup-go@v7
+    - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
       with:
         go-version-file: ${{ env.TOOL_PATH }}/go.mod
 
@@ -45,7 +45,7 @@ jobs:
       run: |
         go run main.go
 
-    - uses: actions/checkout@v7.0.1
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       with:
         persist-credentials: false
         repository: ${{ github.repository_owner }}/${{ secrets.WWW_REPO }}
@@ -56,7 +56,7 @@ jobs:
         mkdir -p ${{ env.DOC_PATH }}
         cp -r runway-buildpack-stack/bp-docs/* ${{ env.DOC_PATH }}
 
-    - uses: peter-evans/create-pull-request@v8
+    - uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.3
       with:
         token: ${{ steps.token.outputs.token }}
         path: www

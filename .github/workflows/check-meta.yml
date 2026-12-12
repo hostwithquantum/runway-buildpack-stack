@@ -9,6 +9,10 @@ on:
 
 permissions: {}
 
+concurrency:
+  group: meta-${{ github.event.number }}
+  cancel-in-progress: true
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -18,9 +22,9 @@ jobs:
       matrix:
         buildpack: [dotnet-core, go, java, java-native-image, nodejs, php, python, ruby, runway, web-servers]
     steps:
-      - uses: actions/checkout@v7.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: buildpacks/github-actions/setup-pack@v6.2.5
+      - uses: buildpacks/github-actions/setup-pack@7078125d8e32d4e192e8d06eefc2fc3a76eb16ad # v6.2.5
       - run: pack config experimental true
       - run: make meta/${{ matrix.buildpack }}/buildpack.cnb
