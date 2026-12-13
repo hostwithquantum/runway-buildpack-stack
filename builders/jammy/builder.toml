@@ -13,8 +13,8 @@ uri = 'docker://r.planetary-quantum.com/buildpacks/java-native-image:11.15.108'
 version = '11.15.108'
 
 [[buildpacks]]
-uri = 'docker://r.planetary-quantum.com/buildpacks/java:18.12.158'
-version = '18.12.158'
+uri = 'docker://r.planetary-quantum.com/buildpacks/java:18.12.159'
+version = '18.12.159'
 
 [[buildpacks]]
 uri = 'docker://r.planetary-quantum.com/buildpacks/nodejs:9.3.86'
@@ -94,7 +94,7 @@ version = '11.15.108'
 [[order]]
 [[order.group]]
 id = 'runway-buildpacks/java'
-version = '18.12.158'
+version = '18.12.159'
 
 [[order]]
 [[order.group]]
