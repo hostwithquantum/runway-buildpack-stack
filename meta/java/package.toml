@@ -3,7 +3,7 @@
   uri = "./"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/bellsoft-liberica:11.10.6"
+  uri = "docker://docker.io/paketobuildpacks/bellsoft-liberica:12.2.0"
 
 [[dependencies]]
   uri = "docker://docker.io/paketobuildpacks/yarn:2.6.2"
