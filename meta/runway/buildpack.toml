@@ -3,7 +3,7 @@ api = "0.7"
 [buildpack]
   id = "runway-buildpacks/runway"
   name = "Buildpack for hugo/mdbook"
-  version = "0.1.88"
+  version = "0.1.89"
 
 [[order]]
 
@@ -20,12 +20,12 @@ api = "0.7"
   [[order.group]]
     id = "paketo-buildpacks/node-engine"
     optional = true
-    version = "8.14.1"
+    version = "9.0.0"
 
   [[order.group]]
     id = "paketo-buildpacks/npm-install"
     optional = true
-    version = "2.3.41"
+    version = "2.4.0"
 
   [[order.group]]
     id = "paketo-buildpacks/node-run-script"
@@ -56,12 +56,12 @@ api = "0.7"
   [[order.group]]
     id = "paketo-buildpacks/node-engine"
     optional = true
-    version = "8.14.1"
+    version = "9.0.0"
 
   [[order.group]]
     id = "paketo-buildpacks/npm-install"
     optional = true
-    version = "2.3.41"
+    version = "2.4.0"
 
   [[order.group]]
     id = "paketo-buildpacks/node-run-script"
