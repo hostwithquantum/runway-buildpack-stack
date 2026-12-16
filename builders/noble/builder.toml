@@ -1,52 +1,52 @@
 description = 'Ubuntu 24.04 Noble Numbat base image with buildpacks'
 
 [[buildpacks]]
-uri = 'docker://r.planetary-quantum.com/buildpacks/dotnet-core:3.1.96'
-version = '3.1.96'
+uri = 'docker://r.planetary-quantum.com/buildpacks/dotnet-core:3.1.97'
+version = '3.1.97'
 
 [[buildpacks]]
-uri = 'docker://r.planetary-quantum.com/buildpacks/go:4.13.104'
-version = '4.13.104'
+uri = 'docker://r.planetary-quantum.com/buildpacks/go:4.13.105'
+version = '4.13.105'
 
 [[buildpacks]]
-uri = 'docker://r.planetary-quantum.com/buildpacks/java-native-image:11.15.109'
-version = '11.15.109'
+uri = 'docker://r.planetary-quantum.com/buildpacks/java-native-image:11.15.110'
+version = '11.15.110'
 
 [[buildpacks]]
-uri = 'docker://r.planetary-quantum.com/buildpacks/java:18.12.161'
-version = '18.12.161'
+uri = 'docker://r.planetary-quantum.com/buildpacks/java:18.12.162'
+version = '18.12.162'
 
 [[buildpacks]]
-uri = 'docker://r.planetary-quantum.com/buildpacks/nodejs:9.3.87'
-version = '9.3.87'
+uri = 'docker://r.planetary-quantum.com/buildpacks/nodejs:9.3.88'
+version = '9.3.88'
 
 [[buildpacks]]
-uri = 'docker://r.planetary-quantum.com/buildpacks/php:2.19.94'
-version = '2.19.94'
+uri = 'docker://r.planetary-quantum.com/buildpacks/php:2.19.95'
+version = '2.19.95'
 
 [[buildpacks]]
 uri = 'docker://docker.io/paketobuildpacks/procfile:5.15.10'
 version = '5.15.10'
 
 [[buildpacks]]
-uri = 'docker://r.planetary-quantum.com/buildpacks/python:2.30.79'
-version = '2.30.79'
+uri = 'docker://r.planetary-quantum.com/buildpacks/python:2.30.80'
+version = '2.30.80'
 
 [[buildpacks]]
-uri = 'docker://r.planetary-quantum.com/buildpacks/ruby:0.47.97'
-version = '0.47.97'
+uri = 'docker://r.planetary-quantum.com/buildpacks/ruby:0.47.98'
+version = '0.47.98'
 
 [[buildpacks]]
-uri = 'docker://r.planetary-quantum.com/buildpacks/web-servers:4.19.2'
-version = '4.19.2'
+uri = 'docker://r.planetary-quantum.com/buildpacks/web-servers:4.19.3'
+version = '4.19.3'
 
 [[buildpacks]]
 uri = 'docker://r.planetary-quantum.com/buildpacks/deno:0.6.0'
 version = '0.6.0'
 
 [[buildpacks]]
-uri = 'docker://r.planetary-quantum.com/buildpacks/runway:0.1.89'
-version = '0.1.89'
+uri = 'docker://r.planetary-quantum.com/buildpacks/runway:0.1.90'
+version = '0.1.90'
 
 [lifecycle]
 version = '0.21.32'
@@ -54,52 +54,52 @@ version = '0.21.32'
 [[order]]
 [[order.group]]
 id = 'runway-buildpacks/ruby'
-version = '0.47.97'
+version = '0.47.98'
 
 [[order]]
 [[order.group]]
 id = 'runway-buildpacks/dotnet-core'
-version = '3.1.96'
+version = '3.1.97'
 
 [[order]]
 [[order.group]]
 id = 'runway-buildpacks/go'
-version = '4.13.104'
+version = '4.13.105'
 
 [[order]]
 [[order.group]]
 id = 'runway-buildpacks/python'
-version = '2.30.79'
+version = '2.30.80'
 
 [[order]]
 [[order.group]]
 id = 'runway-buildpacks/php'
-version = '2.19.94'
+version = '2.19.95'
 
 [[order]]
 [[order.group]]
 id = 'runway-buildpacks/runway'
-version = '0.1.89'
+version = '0.1.90'
 
 [[order]]
 [[order.group]]
 id = 'runway-buildpacks/web-servers'
-version = '4.19.2'
+version = '4.19.3'
 
 [[order]]
 [[order.group]]
 id = 'runway-buildpacks/java-native-image'
-version = '11.15.109'
+version = '11.15.110'
 
 [[order]]
 [[order.group]]
 id = 'runway-buildpacks/java'
-version = '18.12.161'
+version = '18.12.162'
 
 [[order]]
 [[order.group]]
 id = 'runway-buildpacks/nodejs'
-version = '9.3.87'
+version = '9.3.88'
 
 [[order]]
 [[order.group]]
@@ -112,7 +112,7 @@ id = 'runway-buildpacks/deno'
 version = '0.6.0'
 
 [build]
-image = 'docker.io/paketobuildpacks/ubuntu-noble-build:0.0.174'
+image = 'docker.io/paketobuildpacks/ubuntu-noble-build:0.0.175'
 
 [run]
 [[run.images]]
