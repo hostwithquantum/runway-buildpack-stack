@@ -6,7 +6,7 @@ api = "0.7"
   id = "runway-buildpacks/ruby"
   keywords = ["ruby"]
   name = "Buildpack for Ruby"
-  version = "0.47.97"
+  version = "0.47.98"
 
   [[buildpack.licenses]]
     type = "Apache-2.0"
@@ -19,15 +19,15 @@ api = "0.7"
 
   [[order.group]]
     id = "paketo-buildpacks/mri"
-    version = "2.0.20"
+    version = "2.0.21"
 
   [[order.group]]
     id = "paketo-buildpacks/bundler"
-    version = "0.11.3"
+    version = "0.11.4"
 
   [[order.group]]
     id = "paketo-buildpacks/bundle-install"
-    version = "0.9.38"
+    version = "0.9.39"
 
   [[order.group]]
     id = "paketo-buildpacks/node-engine"
@@ -37,21 +37,21 @@ api = "0.7"
   [[order.group]]
     id = "paketo-buildpacks/yarn"
     optional = true
-    version = "2.6.2"
+    version = "2.6.3"
 
   [[order.group]]
     id = "paketo-buildpacks/yarn-install"
     optional = true
-    version = "2.7.35"
+    version = "2.8.0"
 
   [[order.group]]
     id = "paketo-buildpacks/rails-assets"
     optional = true
-    version = "0.10.61"
+    version = "0.10.62"
 
   [[order.group]]
     id = "paketo-buildpacks/puma"
-    version = "0.5.38"
+    version = "0.5.39"
 
   [[order.group]]
     id = "paketo-buildpacks/procfile"
@@ -72,15 +72,15 @@ api = "0.7"
 
   [[order.group]]
     id = "paketo-buildpacks/mri"
-    version = "2.0.20"
+    version = "2.0.21"
 
   [[order.group]]
     id = "paketo-buildpacks/bundler"
-    version = "0.11.3"
+    version = "0.11.4"
 
   [[order.group]]
     id = "paketo-buildpacks/bundle-install"
-    version = "0.9.38"
+    version = "0.9.39"
 
   [[order.group]]
     id = "paketo-buildpacks/node-engine"
@@ -90,21 +90,21 @@ api = "0.7"
   [[order.group]]
     id = "paketo-buildpacks/yarn"
     optional = true
-    version = "2.6.2"
+    version = "2.6.3"
 
   [[order.group]]
     id = "paketo-buildpacks/yarn-install"
     optional = true
-    version = "2.7.35"
+    version = "2.8.0"
 
   [[order.group]]
     id = "paketo-buildpacks/rails-assets"
     optional = true
-    version = "0.10.61"
+    version = "0.10.62"
 
   [[order.group]]
     id = "paketo-buildpacks/thin"
-    version = "0.5.94"
+    version = "0.5.95"
 
   [[order.group]]
     id = "paketo-buildpacks/procfile"
@@ -125,15 +125,15 @@ api = "0.7"
 
   [[order.group]]
     id = "paketo-buildpacks/mri"
-    version = "2.0.20"
+    version = "2.0.21"
 
   [[order.group]]
     id = "paketo-buildpacks/bundler"
-    version = "0.11.3"
+    version = "0.11.4"
 
   [[order.group]]
     id = "paketo-buildpacks/bundle-install"
-    version = "0.9.38"
+    version = "0.9.39"
 
   [[order.group]]
     id = "paketo-buildpacks/node-engine"
@@ -143,21 +143,21 @@ api = "0.7"
   [[order.group]]
     id = "paketo-buildpacks/yarn"
     optional = true
-    version = "2.6.2"
+    version = "2.6.3"
 
   [[order.group]]
     id = "paketo-buildpacks/yarn-install"
     optional = true
-    version = "2.7.35"
+    version = "2.8.0"
 
   [[order.group]]
     id = "paketo-buildpacks/rails-assets"
     optional = true
-    version = "0.10.61"
+    version = "0.10.62"
 
   [[order.group]]
     id = "paketo-buildpacks/unicorn"
-    version = "0.4.97"
+    version = "0.4.98"
 
   [[order.group]]
     id = "paketo-buildpacks/procfile"
@@ -178,15 +178,15 @@ api = "0.7"
 
   [[order.group]]
     id = "paketo-buildpacks/mri"
-    version = "2.0.20"
+    version = "2.0.21"
 
   [[order.group]]
     id = "paketo-buildpacks/bundler"
-    version = "0.11.3"
+    version = "0.11.4"
 
   [[order.group]]
     id = "paketo-buildpacks/bundle-install"
-    version = "0.9.38"
+    version = "0.9.39"
 
   [[order.group]]
     id = "paketo-buildpacks/node-engine"
@@ -196,21 +196,21 @@ api = "0.7"
   [[order.group]]
     id = "paketo-buildpacks/yarn"
     optional = true
-    version = "2.6.2"
+    version = "2.6.3"
 
   [[order.group]]
     id = "paketo-buildpacks/yarn-install"
     optional = true
-    version = "2.7.35"
+    version = "2.8.0"
 
   [[order.group]]
     id = "paketo-buildpacks/rails-assets"
     optional = true
-    version = "0.10.61"
+    version = "0.10.62"
 
   [[order.group]]
     id = "paketo-buildpacks/passenger"
-    version = "0.16.13"
+    version = "0.16.14"
 
   [[order.group]]
     id = "paketo-buildpacks/procfile"
@@ -231,15 +231,15 @@ api = "0.7"
 
   [[order.group]]
     id = "paketo-buildpacks/mri"
-    version = "2.0.20"
+    version = "2.0.21"
 
   [[order.group]]
     id = "paketo-buildpacks/bundler"
-    version = "0.11.3"
+    version = "0.11.4"
 
   [[order.group]]
     id = "paketo-buildpacks/bundle-install"
-    version = "0.9.38"
+    version = "0.9.39"
 
   [[order.group]]
     id = "paketo-buildpacks/node-engine"
@@ -249,21 +249,21 @@ api = "0.7"
   [[order.group]]
     id = "paketo-buildpacks/yarn"
     optional = true
-    version = "2.6.2"
+    version = "2.6.3"
 
   [[order.group]]
     id = "paketo-buildpacks/yarn-install"
     optional = true
-    version = "2.7.35"
+    version = "2.8.0"
 
   [[order.group]]
     id = "paketo-buildpacks/rails-assets"
     optional = true
-    version = "0.10.61"
+    version = "0.10.62"
 
   [[order.group]]
     id = "paketo-buildpacks/rackup"
-    version = "0.4.88"
+    version = "0.4.89"
 
   [[order.group]]
     id = "paketo-buildpacks/procfile"
@@ -284,21 +284,21 @@ api = "0.7"
 
   [[order.group]]
     id = "paketo-buildpacks/mri"
-    version = "2.0.20"
+    version = "2.0.21"
 
   [[order.group]]
     id = "paketo-buildpacks/bundler"
     optional = true
-    version = "0.11.3"
+    version = "0.11.4"
 
   [[order.group]]
     id = "paketo-buildpacks/bundle-install"
     optional = true
-    version = "0.9.38"
+    version = "0.9.39"
 
   [[order.group]]
     id = "paketo-buildpacks/rake"
-    version = "0.4.98"
+    version = "0.4.99"
 
   [[order.group]]
     id = "paketo-buildpacks/procfile"
