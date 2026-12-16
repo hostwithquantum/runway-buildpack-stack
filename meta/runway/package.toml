@@ -9,19 +9,19 @@
   uri = "docker://docker.io/paketobuildpacks/node-engine:9.0.0"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/npm-install:2.4.0"
+  uri = "docker://docker.io/paketobuildpacks/npm-install:2.4.1"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/node-run-script:2.3.65"
+  uri = "docker://docker.io/paketobuildpacks/node-run-script:2.3.66"
 
 [[dependencies]]
   uri = "docker://docker.io/paketobuildpacks/git:1.1.25"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/go-dist:2.12.1"
+  uri = "docker://docker.io/paketobuildpacks/go-dist:2.12.2"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/httpd:1.2.1"
+  uri = "docker://docker.io/paketobuildpacks/httpd:1.2.2"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/nginx:1.4.1"
+  uri = "docker://docker.io/paketobuildpacks/nginx:1.5.0"
