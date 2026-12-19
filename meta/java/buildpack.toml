@@ -6,7 +6,7 @@ api = "0.7"
   id = "runway-buildpacks/java"
   keywords = ["java", "composite"]
   name = "Buildpack for Java"
-  version = "18.12.162"
+  version = "18.12.163"
 
   [[buildpack.licenses]]
     type = "Apache-2.0"
@@ -29,7 +29,7 @@ api = "0.7"
   [[order.group]]
     id = "paketo-buildpacks/node-engine"
     optional = true
-    version = "9.0.0"
+    version = "9.1.0"
 
   [[order.group]]
     id = "paketo-buildpacks/syft"
@@ -104,7 +104,7 @@ api = "0.7"
   [[order.group]]
     id = "paketo-buildpacks/datadog"
     optional = true
-    version = "6.15.8"
+    version = "6.16.0"
 
   [[order.group]]
     id = "paketo-buildpacks/java-memory-assistant"
