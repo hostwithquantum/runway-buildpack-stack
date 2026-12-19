@@ -1,24 +1,24 @@
 description = 'Ubuntu 24.04 Noble Numbat base image with buildpacks'
 
 [[buildpacks]]
-uri = 'docker://r.planetary-quantum.com/buildpacks/dotnet-core:3.1.97'
-version = '3.1.97'
+uri = 'docker://r.planetary-quantum.com/buildpacks/dotnet-core:3.1.98'
+version = '3.1.98'
 
 [[buildpacks]]
-uri = 'docker://r.planetary-quantum.com/buildpacks/go:4.13.105'
-version = '4.13.105'
+uri = 'docker://r.planetary-quantum.com/buildpacks/go:4.13.106'
+version = '4.13.106'
 
 [[buildpacks]]
-uri = 'docker://r.planetary-quantum.com/buildpacks/java-native-image:11.15.110'
-version = '11.15.110'
+uri = 'docker://r.planetary-quantum.com/buildpacks/java-native-image:11.15.111'
+version = '11.15.111'
 
 [[buildpacks]]
-uri = 'docker://r.planetary-quantum.com/buildpacks/java:18.12.162'
-version = '18.12.162'
+uri = 'docker://r.planetary-quantum.com/buildpacks/java:18.12.163'
+version = '18.12.163'
 
 [[buildpacks]]
-uri = 'docker://r.planetary-quantum.com/buildpacks/nodejs:9.3.88'
-version = '9.3.88'
+uri = 'docker://r.planetary-quantum.com/buildpacks/nodejs:9.3.89'
+version = '9.3.89'
 
 [[buildpacks]]
 uri = 'docker://r.planetary-quantum.com/buildpacks/php:2.19.96'
@@ -33,20 +33,20 @@ uri = 'docker://r.planetary-quantum.com/buildpacks/python:2.30.80'
 version = '2.30.80'
 
 [[buildpacks]]
-uri = 'docker://r.planetary-quantum.com/buildpacks/ruby:0.47.98'
-version = '0.47.98'
+uri = 'docker://r.planetary-quantum.com/buildpacks/ruby:0.47.99'
+version = '0.47.99'
 
 [[buildpacks]]
-uri = 'docker://r.planetary-quantum.com/buildpacks/web-servers:4.19.3'
-version = '4.19.3'
+uri = 'docker://r.planetary-quantum.com/buildpacks/web-servers:4.19.4'
+version = '4.19.4'
 
 [[buildpacks]]
 uri = 'docker://r.planetary-quantum.com/buildpacks/deno:0.6.0'
 version = '0.6.0'
 
 [[buildpacks]]
-uri = 'docker://r.planetary-quantum.com/buildpacks/runway:0.1.90'
-version = '0.1.90'
+uri = 'docker://r.planetary-quantum.com/buildpacks/runway:0.1.91'
+version = '0.1.91'
 
 [lifecycle]
 version = '0.21.32'
@@ -54,17 +54,17 @@ version = '0.21.32'
 [[order]]
 [[order.group]]
 id = 'runway-buildpacks/ruby'
-version = '0.47.98'
+version = '0.47.99'
 
 [[order]]
 [[order.group]]
 id = 'runway-buildpacks/dotnet-core'
-version = '3.1.97'
+version = '3.1.98'
 
 [[order]]
 [[order.group]]
 id = 'runway-buildpacks/go'
-version = '4.13.105'
+version = '4.13.106'
 
 [[order]]
 [[order.group]]
@@ -79,27 +79,27 @@ version = '2.19.96'
 [[order]]
 [[order.group]]
 id = 'runway-buildpacks/runway'
-version = '0.1.90'
+version = '0.1.91'
 
 [[order]]
 [[order.group]]
 id = 'runway-buildpacks/web-servers'
-version = '4.19.3'
+version = '4.19.4'
 
 [[order]]
 [[order.group]]
 id = 'runway-buildpacks/java-native-image'
-version = '11.15.110'
+version = '11.15.111'
 
 [[order]]
 [[order.group]]
 id = 'runway-buildpacks/java'
-version = '18.12.162'
+version = '18.12.163'
 
 [[order]]
 [[order.group]]
 id = 'runway-buildpacks/nodejs'
-version = '9.3.88'
+version = '9.3.89'
 
 [[order]]
 [[order.group]]
