@@ -6,10 +6,10 @@
   uri = "docker://r.planetary-quantum.com/buildpacks/static-websites:0.6.0"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/node-engine:9.1.0"
+  uri = "docker://docker.io/paketobuildpacks/node-engine:9.1.1"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/npm-install:2.4.1"
+  uri = "docker://docker.io/paketobuildpacks/npm-install:2.4.2"
 
 [[dependencies]]
   uri = "docker://docker.io/paketobuildpacks/node-run-script:2.3.66"
@@ -18,10 +18,10 @@
   uri = "docker://docker.io/paketobuildpacks/git:1.1.25"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/go-dist:2.12.2"
+  uri = "docker://docker.io/paketobuildpacks/go-dist:2.12.3"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/httpd:1.2.2"
+  uri = "docker://docker.io/paketobuildpacks/httpd:1.2.3"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/nginx:1.5.0"
+  uri = "docker://docker.io/paketobuildpacks/nginx:1.5.1"
