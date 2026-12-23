@@ -6,7 +6,7 @@ api = "0.7"
   id = "runway-buildpacks/go"
   keywords = ["go", "golang"]
   name = "Buildpack for Go"
-  version = "4.13.106"
+  version = "4.13.107"
 
   [[buildpack.licenses]]
     type = "Apache-2.0"
@@ -19,7 +19,7 @@ api = "0.7"
 
   [[order.group]]
     id = "paketo-buildpacks/go-dist"
-    version = "2.12.2"
+    version = "2.12.3"
 
   [[order.group]]
     id = "paketo-buildpacks/git"
@@ -29,12 +29,12 @@ api = "0.7"
   [[order.group]]
     id = "paketo-buildpacks/node-engine"
     optional = true
-    version = "9.1.0"
+    version = "9.1.1"
 
   [[order.group]]
     id = "paketo-buildpacks/npm-install"
     optional = true
-    version = "2.4.1"
+    version = "2.4.2"
 
   [[order.group]]
     id = "paketo-buildpacks/node-run-script"
@@ -43,7 +43,7 @@ api = "0.7"
 
   [[order.group]]
     id = "paketo-buildpacks/go-mod-vendor"
-    version = "1.1.54"
+    version = "1.1.55"
 
   [[order.group]]
     id = "paketo-community/go-generate"
@@ -52,7 +52,7 @@ api = "0.7"
 
   [[order.group]]
     id = "paketo-buildpacks/go-build"
-    version = "2.4.54"
+    version = "2.4.55"
 
   [[order.group]]
     id = "paketo-buildpacks/procfile"
@@ -73,7 +73,7 @@ api = "0.7"
 
   [[order.group]]
     id = "paketo-buildpacks/go-dist"
-    version = "2.12.2"
+    version = "2.12.3"
 
   [[order.group]]
     id = "paketo-buildpacks/git"
@@ -83,12 +83,12 @@ api = "0.7"
   [[order.group]]
     id = "paketo-buildpacks/node-engine"
     optional = true
-    version = "9.1.0"
+    version = "9.1.1"
 
   [[order.group]]
     id = "paketo-buildpacks/npm-install"
     optional = true
-    version = "2.4.1"
+    version = "2.4.2"
 
   [[order.group]]
     id = "paketo-buildpacks/node-run-script"
@@ -102,7 +102,7 @@ api = "0.7"
 
   [[order.group]]
     id = "paketo-buildpacks/go-build"
-    version = "2.4.54"
+    version = "2.4.55"
 
   [[order.group]]
     id = "paketo-buildpacks/procfile"
