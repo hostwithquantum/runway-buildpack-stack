@@ -6,7 +6,7 @@ api = "0.7"
   id = "runway-buildpacks/java-native-image"
   keywords = ["java", "composite", "native-image"]
   name = "Buildpack for Java Native Image"
-  version = "11.15.111"
+  version = "11.15.112"
 
   [[buildpack.licenses]]
     type = "Apache-2.0"
@@ -24,12 +24,12 @@ api = "0.7"
 
   [[order.group]]
     id = "paketo-buildpacks/bellsoft-liberica"
-    version = "12.3.0"
+    version = "12.3.1"
 
   [[order.group]]
     id = "paketo-buildpacks/syft"
     optional = true
-    version = "2.44.5"
+    version = "2.45.0"
 
   [[order.group]]
     id = "paketo-buildpacks/leiningen"
@@ -59,16 +59,16 @@ api = "0.7"
   [[order.group]]
     id = "paketo-buildpacks/spring-boot"
     optional = true
-    version = "5.42.2"
+    version = "5.42.3"
 
   [[order.group]]
     id = "paketo-buildpacks/datadog"
     optional = true
-    version = "6.16.0"
+    version = "6.16.1"
 
   [[order.group]]
     id = "paketo-buildpacks/native-image"
-    version = "5.20.0"
+    version = "5.20.1"
 
   [[order.group]]
     id = "paketo-buildpacks/procfile"
