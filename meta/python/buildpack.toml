@@ -3,7 +3,7 @@ api = "0.8"
 [buildpack]
   id = "runway-buildpacks/python"
   name = "Buildpack for Python"
-  version = "2.30.80"
+  version = "2.30.81"
 
   [[buildpack.licenses]]
     type = "Apache-2.0"
@@ -16,23 +16,23 @@ api = "0.8"
 
   [[order.group]]
     id = "paketo-buildpacks/cpython"
-    version = "1.20.1"
+    version = "1.20.2"
 
   [[order.group]]
     id = "paketo-buildpacks/pip"
-    version = "0.31.0"
+    version = "0.31.1"
 
   [[order.group]]
     id = "paketo-buildpacks/pipenv"
-    version = "1.35.0"
+    version = "1.36.0"
 
   [[order.group]]
     id = "paketo-buildpacks/pipenv-install"
-    version = "0.7.56"
+    version = "0.7.57"
 
   [[order.group]]
     id = "paketo-buildpacks/python-start"
-    version = "0.18.12"
+    version = "0.18.13"
 
   [[order.group]]
     id = "paketo-buildpacks/procfile"
@@ -53,19 +53,19 @@ api = "0.8"
 
   [[order.group]]
     id = "paketo-buildpacks/cpython"
-    version = "1.20.1"
+    version = "1.20.2"
 
   [[order.group]]
     id = "paketo-buildpacks/pip"
-    version = "0.31.0"
+    version = "0.31.1"
 
   [[order.group]]
     id = "paketo-buildpacks/pip-install"
-    version = "0.7.57"
+    version = "0.7.58"
 
   [[order.group]]
     id = "paketo-buildpacks/python-start"
-    version = "0.18.12"
+    version = "0.18.13"
 
   [[order.group]]
     id = "paketo-buildpacks/procfile"
@@ -86,15 +86,15 @@ api = "0.8"
 
   [[order.group]]
     id = "paketo-buildpacks/miniconda"
-    version = "0.11.54"
+    version = "0.11.55"
 
   [[order.group]]
     id = "paketo-buildpacks/conda-env-update"
-    version = "0.8.54"
+    version = "0.8.55"
 
   [[order.group]]
     id = "paketo-buildpacks/python-start"
-    version = "0.18.12"
+    version = "0.18.13"
 
   [[order.group]]
     id = "paketo-buildpacks/procfile"
@@ -115,23 +115,23 @@ api = "0.8"
 
   [[order.group]]
     id = "paketo-buildpacks/cpython"
-    version = "1.20.1"
+    version = "1.20.2"
 
   [[order.group]]
     id = "paketo-buildpacks/pip"
-    version = "0.31.0"
+    version = "0.31.1"
 
   [[order.group]]
     id = "paketo-buildpacks/poetry"
-    version = "0.18.0"
+    version = "0.18.1"
 
   [[order.group]]
     id = "paketo-buildpacks/poetry-install"
-    version = "0.6.62"
+    version = "0.6.63"
 
   [[order.group]]
     id = "paketo-buildpacks/poetry-run"
-    version = "0.5.56"
+    version = "0.5.57"
 
   [[order.group]]
     id = "paketo-buildpacks/procfile"
@@ -152,23 +152,23 @@ api = "0.8"
 
   [[order.group]]
     id = "paketo-buildpacks/cpython"
-    version = "1.20.1"
+    version = "1.20.2"
 
   [[order.group]]
     id = "paketo-buildpacks/pip"
-    version = "0.31.0"
+    version = "0.31.1"
 
   [[order.group]]
     id = "paketo-buildpacks/poetry"
-    version = "0.18.0"
+    version = "0.18.1"
 
   [[order.group]]
     id = "paketo-buildpacks/poetry-install"
-    version = "0.6.62"
+    version = "0.6.63"
 
   [[order.group]]
     id = "paketo-buildpacks/python-start"
-    version = "0.18.12"
+    version = "0.18.13"
 
   [[order.group]]
     id = "paketo-buildpacks/procfile"
@@ -189,11 +189,11 @@ api = "0.8"
 
   [[order.group]]
     id = "paketo-buildpacks/cpython"
-    version = "1.20.1"
+    version = "1.20.2"
 
   [[order.group]]
     id = "paketo-buildpacks/python-start"
-    version = "0.18.12"
+    version = "0.18.13"
 
   [[order.group]]
     id = "paketo-buildpacks/procfile"
