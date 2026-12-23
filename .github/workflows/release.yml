@@ -105,7 +105,7 @@ jobs:
           type=raw,value=latest,enable=${{ startsWith(github.ref, 'refs/tags/') }}
           type=ref,event=pr,prefix=pr-
 
-    - uses: buildpacks/github-actions/setup-pack@7078125d8e32d4e192e8d06eefc2fc3a76eb16ad # v6.2.5
+    - uses: buildpacks/github-actions/setup-pack@3d42c111a89b2059e8983a62f5c8203d02fe172e # v6.3.0
 
     - uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
       with:
