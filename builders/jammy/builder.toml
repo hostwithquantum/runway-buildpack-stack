@@ -112,7 +112,7 @@ id = 'runway-buildpacks/deno'
 version = '0.6.0'
 
 [build]
-image = 'docker.io/paketobuildpacks/build-jammy-full:0.1.277'
+image = 'docker.io/paketobuildpacks/build-jammy-full:0.1.278'
 
 [run]
 [[run.images]]
