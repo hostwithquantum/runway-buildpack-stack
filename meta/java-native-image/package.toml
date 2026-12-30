@@ -6,10 +6,10 @@
   uri = "docker://docker.io/paketobuildpacks/upx:4.3.15"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/bellsoft-liberica:12.4.0"
+  uri = "docker://docker.io/paketobuildpacks/bellsoft-liberica:12.4.1"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/syft:2.45.0"
+  uri = "docker://docker.io/paketobuildpacks/syft:2.45.1"
 
 [[dependencies]]
   uri = "docker://docker.io/paketobuildpacks/leiningen:4.17.11"
@@ -27,13 +27,13 @@
   uri = "docker://docker.io/paketobuildpacks/executable-jar:6.17.9"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/spring-boot:5.42.3"
+  uri = "docker://docker.io/paketobuildpacks/spring-boot:5.42.4"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/datadog:6.16.1"
+  uri = "docker://docker.io/paketobuildpacks/datadog:6.16.2"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/native-image:5.20.1"
+  uri = "docker://docker.io/paketobuildpacks/native-image:5.20.2"
 
 [[dependencies]]
   uri = "docker://docker.io/paketobuildpacks/procfile:5.15.10"
